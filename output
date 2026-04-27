@@ -1,0 +1,10 @@
+Enqueued: Mochi is a fluffy little cat (Cuteness: 10/10)
+Enqueued: Biscuit is a tiny little puppy (Cuteness: 9/10)
+Enqueued: Noodle is a fluffy little cat (Cuteness: 10/10)
+Queue is full! Cannot enqueue: Dumpling is a tiny little puppy
+Queue size: 3
+Dequeued: Mochi is a fluffy little cat
+Dequeued: Biscuit is a tiny little puppy
+Dequeued: Noodle is a fluffy little cat
+Queue is empty! Nothing to dequeue.
+Queue size: 0
